@@ -1,0 +1,63 @@
+@-moz-document domain("bing.com") {
+/* HÌNH NỀN VÀ TONE MÀU NỀN */
+    body, #b_content, #b_results, .b_header, #b_header, #b_footer {
+        background-image: url("https://raw.githubusercontent.com/hieubt1710/wallpaper-for-my-bing-search/main/eyes.png") !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        background-position: center !important;
+        background-size: cover !important;
+        background-color: #1e242b !important; 
+    }
+
+    /* KHUNG KẾT QUẢ*/
+    .b_algo, #b_results > li, .b_ans, .b_cins, .b_g_cont {
+        background-color: rgba(26, 33, 42, 0.65) !important; 
+        backdrop-filter: blur(10px) !important;
+        border-radius: 12px !important;
+        padding: 16px !important;
+        margin-bottom: 16px !important;
+        border: 1px solid rgba(255, 255, 255, 0.05) !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+    }
+
+    /* Khung tìm hiểu thêm bên phải */
+    #b_context .b_ans, #b_context #wpc_ag, .b_contextBox {
+        background-color: rgba(26, 33, 42, 0.65) !important;
+        backdrop-filter: blur(10px) !important;
+        border-radius: 12px !important;
+        border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    }
+
+    /* THANH TÌM KIẾM CHÍNH */
+    .b_searchboxForm {
+        background: rgba(36, 45, 56, 0.8) !important;
+        border-radius: 24px !important;
+        border: 1px solid rgba(235, 163, 120, 0.3) !important; 
+    }
+    
+    /* Gợi ý tìm kiếm khi gõ*/
+    .sa_as, #sw_as #sa_ul {
+        background: rgba(22, 28, 36, 0.98) !important;
+        border-radius: 0 0 24px 24px !important;
+    }
+
+    /* MÀU CHỮ */
+    h2 a, .b_algo h2 a, .b_ans h2 a, .b_contextBox h2 {
+        color: #fca37d !important; 
+    }
+    
+    /* Link nhỏ phía trên */
+    .b_attribution cite, .b_attribution {
+        color: #9cb4c9 !important;
+    }
+    
+    /* Chữ mô tả dùng */
+    .b_caption, p, span, h3 {
+        color: #d1d9e0 !important; 
+    }
+
+    /* ẨN CÁC THÀNH PHẦN THỪA CHO GỌN TRANG */
+    #b_opp, .b_ad, #ev_hook {
+        display: none !important;
+    }
+}
